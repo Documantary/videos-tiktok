@@ -1,0 +1,34 @@
+name: Fabriquer un episode
+on:
+  push:
+    branches: [main]
+    paths: [a_fabriquer.txt]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: fabrication
+jobs:
+  video:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: Outils
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-inter libegl1 libgl1
+          pip install --break-system-packages -q skia-python==144.1 numpy soundfile sherpa-onnx==2.0.4
+          mkdir -p x
+          B=https://github.com/k2-fsa/sherpa-onnx/releases/download
+          curl -sSfL $B/tts-models/sherpa-onnx-supertonic-3-tts-int8-2026-05-11.tar.bz2 | tar xj -C x
+          curl -sSfL $B/asr-models/sherpa-onnx-whisper-small.tar.bz2 | tar xj -C x
+      - name: Fabrication
+        run: bash lib/fabriquer.sh "$(tr -d '[:space:]' < a_fabriquer.txt)"
+      - name: Rangement
+        run: |
+          git config user.name "robot-video"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add videos
+          git commit -m "Ajoute la video $(tr -d '[:space:]' < a_fabriquer.txt)"
+          git pull --rebase -q
+          git push
