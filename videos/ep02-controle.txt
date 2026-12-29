@@ -1,0 +1,18 @@
+>0.1 L2.46/3.50 sd4.5 pause0.44 Tu tombes dans le soleil et ça chauffe déjà.
+>4.0 L4.32/4.40 sd5.0 pause0.39 La couronne dépasse 1 million de degrés. C'est pire que la surface.
+>9.0 L4.21/4.80 sd5.1 pause0.43 La surface, elle, bouillonne. Chaque bulle est grande comme la France.
+>14.4 L4.33/5.40 sd4.4 pause0.29 Dessous, le gaz bout comme de l'eau sur 200 000 km.
+>20.4 L4.90/6.40 sd4.3 pause0.44 Ici, la lumière est piégée. Elle met des milliers d'années à trouver la sortie.
+>27.5 L1.97/2.80 sd5.2 pause0.44 Le coeur, 15 millions de degrés.
+>30.5 L1.69/2.60 sd5.0 pause0.07 C'est ici que naît la lumière du jour.
+>33.6 L3.29/4.30 sd4.3 pause0.44 et demain, tu tombes ou trou noir ou fond de l'océan.
+  Duration: 00:00:38.00, start: 0.000000, bitrate: 4322 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1080x1920, 4116 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 44100 Hz, stereo, fltp, 197 kb/s (default)
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> wrapped_avframe (native))
+  Stream #0:1 -> #0:1 (aac (native) -> pcm_s16le (native))
+  Stream #0:0(und): Video: wrapped_avframe, yuv420p(progressive), 1080x1920, q=2-31, 200 kb/s, 30 fps, 30 tbn (default)
+  Stream #0:1(und): Audio: pcm_s16le, 44100 Hz, stereo, s16, 1411 kb/s (default)
+    I:         -14.1 LUFS
+    Peak:       -1.4 dBFS
