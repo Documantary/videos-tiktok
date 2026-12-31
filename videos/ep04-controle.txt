@@ -1,0 +1,18 @@
+>0.1 L3.33/3.50 sd5.1 pause0.48 tu tombes au fond de l'océan. Quelque chose t'attend d'en bas.
+>4.0 L3.93/4.50 sd5.4 pause0.76 Vers 20 mètres, ton corps ne flotte plus. Il coule tout seul.
+>8.9 L4.12/4.60 sd4.8 pause0.39 Sous mille mètres, plus aucun rayon de soleil. C'est le noir total.
+>13.9 L4.44/4.60 sd4.5 pause0.43 ces lueurs sont vivantes. Ici, les animaux fabriquent leur lumière.
+>19.0 L4.92/5.40 sd4.7 pause0.31 Voici le poisson le plus profond, jamais filmé. Il vit à plus de 8 000 mètres.
+>25.0 L4.04/4.90 sd5.8 pause0.45 La pression t'écrase, elle est mille fois plus forte qu'à la surface.
+>30.2 L2.86/3.70 sd5.0 pause0.45 Et tout en bas, il y a un sac plastique.
+>34.2 L2.35/3.70 sd6.0 pause0.28 Et toi, là-dessous, tu aurais peur de quoi ?
+  Duration: 00:00:38.00, start: 0.000000, bitrate: 3301 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1080x1920, 3094 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 44100 Hz, stereo, fltp, 197 kb/s (default)
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> wrapped_avframe (native))
+  Stream #0:1 -> #0:1 (aac (native) -> pcm_s16le (native))
+  Stream #0:0(und): Video: wrapped_avframe, yuv420p(progressive), 1080x1920, q=2-31, 200 kb/s, 30 fps, 30 tbn (default)
+  Stream #0:1(und): Audio: pcm_s16le, 44100 Hz, stereo, s16, 1411 kb/s (default)
+    I:         -14.2 LUFS
+    Peak:       -1.4 dBFS
