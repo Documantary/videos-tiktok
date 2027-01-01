@@ -1,13 +1,13 @@
 import sys;sys.path.insert(0,'lib')
 from st import *
 import soundfile as sf,sys
-S=[(0.1,4.3,"Tu tombes sur Vénus. Au sol, la meilleure sonde a tenu combien de temps ?","tutombessurvenusausollameilleuresondeatenucombiendetemps"),
-(4.7,9.1,"Là-haut, des vents à trois cent soixante kilomètres heure. Et des nuages d'acide !","lahautdesventsakilometresheureetdesnuagesdacide"),
+S=[(0.1,4.3,"Tu tombes sur Vénus ! La meilleure sonde a tenu combien de temps ?","tutombessurvenuslameilleuresondeatenucombiendetemps"),
+(4.7,9.1,"Là-haut, des vents à trois cent soixante kilomètres heure, et de l'acide !","lahautdesventsakilometresheureetdelacide"),
 (9.5,13.9,"Plus bas, surprise ! La pression est la même que chez toi.","plusbassurpriselapressionestlamemequecheztoi"),
 (14.3,18.7,"Mais il pleut de l'acide. Il s'évapore avant de toucher le sol.","maisilpleutdelacideilsevaporeavantdetoucherlesol"),
 (19.1,24.4,"Ensuite, tu tombes au ralenti. L'air est si épais qu'il ressemble à un liquide.","ensuitetutombesauralentilairestsiepaisquilressembleaunliquide"),
 (25.0,29.9,"En bas, il fait si chaud que le plomb fond tout seul.","enbasilfaitsichaudqueleplombfondtoutseul"),
-(30.3,34.1,"Réponse B ! La sonde a tenu cent vingt-sept minutes.","reponseblasondeatenuminutes"),
+(30.3,34.1,"Réponse B ! La sonde a tenu un peu plus de deux heures.","reponseblasondeatenuunpeuplusdedeuxheures"),
 (34.5,37.9,"Et toi, tu vivrais dans ses nuages ?","ettoituvivraisdanssesnuages")]
 import difflib,unicodedata
 nz=lambda s:re.sub(r'[^a-z]','',unicodedata.normalize('NFD',s.lower()).encode('ascii','ignore').decode())
