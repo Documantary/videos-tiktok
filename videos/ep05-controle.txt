@@ -1,0 +1,18 @@
+>0.1 L4.51/4.20 sd4.2 pause0.60 Tu tombes sur Vénu. Au sol, la meilleure sonde a tenu combien de temps ?
+>4.7 L4.92/4.40 sd4.1 pause0.71 là-haut, des vents à 360 km/h et des nuages d'acide.
+>9.5 L4.19/4.40 sd5.4 pause0.48 plus bas, surprise, la pression est la même que chez toi.
+>14.3 L4.05/4.40 sd4.5 pause0.44 Mais il pleut de l'acide. Il s'évapore avant de toucher le sol.
+>19.1 L4.55/5.30 sd4.6 pause0.45 Ensuite, tu tombes au ralenti. L'air est si épais qu'il ressemble à un liquide.
+>25.0 L3.03/4.90 sd4.4 pause0.34 En bas, il fait si chaud que le plomb font tout seul.
+>30.3 L3.13/3.80 sd5.8 pause1.44 Réponse B, la sonde a tenu 125 minutes.
+>34.5 L1.81/3.40 sd4.6 pause0.07 Et toi, tu vivrais dans ces nuages.
+  Duration: 00:00:38.00, start: 0.000000, bitrate: 2912 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1080x1920, 2705 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 44100 Hz, stereo, fltp, 198 kb/s (default)
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> wrapped_avframe (native))
+  Stream #0:1 -> #0:1 (aac (native) -> pcm_s16le (native))
+  Stream #0:0(und): Video: wrapped_avframe, yuv420p(progressive), 1080x1920, q=2-31, 200 kb/s, 30 fps, 30 tbn (default)
+  Stream #0:1(und): Audio: pcm_s16le, 44100 Hz, stereo, s16, 1411 kb/s (default)
+    I:         -14.2 LUFS
+    Peak:       -1.3 dBFS
