@@ -1,0 +1,19 @@
+>0.1 L2.94/3.40 sd4.6 pause1.39 Tu tombes au centre de la Terre et tu vas ressortir.
+>3.9 L3.97/4.40 sd4.4 pause0.33 Le trou le plus profond du monde s'arrête ici à 12 km.
+>8.7 L3.24/4.20 sd5.0 pause0.43 Ici naissent les diamants bien plus bas que nos mines.
+>13.3 L3.40/4.40 sd5.2 pause0.43 puis la roche coule, aussi lentement que poussent tes ongles.
+>18.1 L4.20/4.60 sd4.7 pause0.45 Ensuite, un océan de fer liquide. Il fait marcher taboussole.
+>23.1 L3.92/4.40 sd4.9 pause1.01 Le cœur est chaud comme la surface du soleil. Mais il est solide.
+>27.9 L3.05/4.50 sd5.3 pause0.47 Et au centre, tu ne pèses plus rien. Tu flottes.
+>32.8 L2.49/2.40 sd4.6 pause0.39 38 minutes plus tard, tu ressors.
+>35.4 L1.75/2.50 sd5.4 pause0.15 Et toi, tu voudrais ressortir où ?
+  Duration: 00:00:38.00, start: 0.000000, bitrate: 4879 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1080x1920, 4673 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 44100 Hz, stereo, fltp, 197 kb/s (default)
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> wrapped_avframe (native))
+  Stream #0:1 -> #0:1 (aac (native) -> pcm_s16le (native))
+  Stream #0:0(und): Video: wrapped_avframe, yuv420p(progressive), 1080x1920, q=2-31, 200 kb/s, 30 fps, 30 tbn (default)
+  Stream #0:1(und): Audio: pcm_s16le, 44100 Hz, stereo, s16, 1411 kb/s (default)
+    I:         -14.1 LUFS
+    Peak:        0.8 dBFS
